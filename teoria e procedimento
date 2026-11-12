@@ -2,3 +2,11 @@ si immette il codice in arduino ide e si seleziona la board e la porta installan
 Dopo averlo lanciato, per vedere l'output dobbiamo impostare il numero di baud che si può vedere sulla destra.
 La temperatura cambierà a seconda delle varie rilevazioni del sensore ds18b20.
 Per poter selezionare la porta dedicata a questo sensore abbiamo usato lo scorso modello di esp, non avendo l'autorizzazione di installare driver.
+
+Creiamo un sito non su internet perchè lo stiamo scrivendo sul browser: arduino ide 
+con il codice per usare i dati dell'esp crea il sito con il suo indirizzo ip da incollare sul motore di ricerca per vedere la misurazione di temperatura.
+Il led si accende quando il wi-fi è spento o non prende.
+Con il multimetro settato per la continità, quindi quando il circuito è chiuso, misuriamo il ds18b20 sui 3 pin header.
+           Il pin header di sinistra lo collego col multimetro con l'altro pin con il cappuccio nero al di sopra di destra.
+           Il pin header del centro lo collego col multimetro con l'altro pin con il cappuccio nero al di sopra di sinistra.
+           Il pin header di destra lo collego col multimetro con l'altro pin con il cappuccio nero al di sopra del centro.
