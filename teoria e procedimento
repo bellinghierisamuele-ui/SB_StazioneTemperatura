@@ -10,3 +10,5 @@ Con il multimetro settato per la continità, quindi quando il circuito è chiuso
            Il pin header di sinistra lo collego col multimetro con l'altro pin con il cappuccio nero al di sopra di destra.
            Il pin header del centro lo collego col multimetro con l'altro pin con il cappuccio nero al di sopra di sinistra.
            Il pin header di destra lo collego col multimetro con l'altro pin con il cappuccio nero al di sopra del centro.
+fisicamente dobbiamo usare il wi-fi sul pc per far funzionare l'esp con il sito, perchè grazie alla libreria e il codice per il wi-fi, 
+l'esp funiona insieme al sito attraverso questa connessione.
